@@ -1,0 +1,11 @@
+service:
+  type: web
+  name: college-study-hub
+  image:
+    build: .
+  ports:
+    - targetPort: 3000
+      port: 80
+  env:
+    - key: NODE_ENV
+      value: production
